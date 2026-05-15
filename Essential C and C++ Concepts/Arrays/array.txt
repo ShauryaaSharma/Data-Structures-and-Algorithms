@@ -1,0 +1,7 @@
+From `index.cpp` code we learn:
+
+1. If an array is declared but not initialized, then it will be filled with garbage values. Example: `A[]`
+2. If an array is declared and all the declared spaces have been initialized, then it will contain the values it was initialized with. Example: `B[]`
+3. If an array is declared and initialized, but the number of initialized values is less than the declared size of the array, then `0` is stored in the non-initialized spaces. Example: `C[]`
+
+These declared arrays are stored in the sack frame of the main memory. 

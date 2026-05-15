@@ -1,0 +1,9 @@
+Pointer is an address variable used for storing the address of data. All pointers take same amount of memory. 
+
+The program cannot access the heap directly, it can only access the stack. Hence we use pointers to access data placed in the heap or outside of the program, i.e. hard-drive etc.
+
+Pointers are used for:
+1. Accessing Heap.
+2. Accessing other Resources. 
+3. Parameter Passing. (More examples on this ahead.)
+

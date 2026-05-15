@@ -1,0 +1,5 @@
+Structure: Collection of dis-similar data items under one name. Basically, When we want to create our own data type we can use a structure. It is a user defined data type.
+
+It is often used to represent real-world objects, like a "Student" with a name, age, and ID, making complex data easier to manage than using separate individual variables
+
+To manupulate the data inside a structure we use a dot operator ".".

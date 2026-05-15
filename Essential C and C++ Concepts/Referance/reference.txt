@@ -1,0 +1,2 @@
+It is simply a nickname given to a variable. It is useful in parameter passing. 
+This has no seperate storage, and once bound to a variable it cannot be changed to refer to something else later. 
